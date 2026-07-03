@@ -6,7 +6,7 @@ of London).
 **Status: scoped, not built — see [`SCOPE-NOTE.md`](SCOPE-NOTE.md) for the full
 reasoning.**
 
-**Live showcase:** *[add Streamlit Community Cloud URL here once deployed]*
+**Live showcase:** [sanctions-adverse-media-triage-dashboard](https://sanctions-adverse-media-triage-dashboard-ei7wszaiawuucxcbmnhxx.streamlit.app/) *(shows the scope note explaining why this is deliberately not built as a functioning tool — not a working demo)*
 
 Unlike the other projects in this portfolio, this one does not include a sample
 prompt/output pair. Real sanctions and adverse-media screening requires licensed data
